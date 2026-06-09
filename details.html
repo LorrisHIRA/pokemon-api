@@ -6,22 +6,23 @@
   <title>Pokémon Details</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body class="details-page">
+<body>
+
   <header>
-    <div class="header-inner">
-      <a href="index.html" class="back-btn">← Back to Pokédex</a>
-    </div>
+    <a href="index.html" class="back-btn">← Back</a>
+    <h1>Pokémon Details</h1>
   </header>
 
   <main>
-    <div id="loading" class="loading-state">
-      <div class="spinner"></div>
-      <p>Fetching Pokémon data...</p>
+    <div id="loading">
+      <p>Loading...</p>
     </div>
-    <div id="error" class="error-state hidden">
-      <p>⚠️ Could not load this Pokémon. It may not exist.</p>
+
+    <div id="error" class="hidden">
+      <p>Could not load this Pokémon.</p>
       <a href="index.html">← Go back</a>
     </div>
+
     <div id="details" class="details-container hidden"></div>
   </main>
 
