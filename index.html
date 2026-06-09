@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pokédex</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="pokeball-icon">
+        <div class="pokeball-top"></div>
+        <div class="pokeball-mid"></div>
+        <div class="pokeball-bot"></div>
+      </div>
+      <h1>Pokédex</h1>
+      <p class="subtitle">Explore the world of Pokémon</p>
+    </div>
+  </header>
+
+  <main>
+    <div id="loading" class="loading-state">
+      <div class="spinner"></div>
+      <p>Loading Pokémon...</p>
+    </div>
+    <div id="error" class="error-state hidden">
+      <p>⚠️ Failed to load Pokémon. Check your connection and try again.</p>
+      <button onclick="loadPokemon()">Retry</button>
+    </div>
+    <div id="grid" class="pokemon-grid"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

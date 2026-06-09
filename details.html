@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pokémon Details</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="details-page">
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="back-btn">← Back to Pokédex</a>
+    </div>
+  </header>
+
+  <main>
+    <div id="loading" class="loading-state">
+      <div class="spinner"></div>
+      <p>Fetching Pokémon data...</p>
+    </div>
+    <div id="error" class="error-state hidden">
+      <p>⚠️ Could not load this Pokémon. It may not exist.</p>
+      <a href="index.html">← Go back</a>
+    </div>
+    <div id="details" class="details-container hidden"></div>
+  </main>
+
+  <script src="details.js"></script>
+</body>
+</html>
